@@ -1,0 +1,19 @@
+display_name: "监管平台运维招投标商机雷达"
+display_name_en: "Supervision Platform Maintenance Tender Opportunity Radar"
+short_description: "发现监管平台运维招投标线索，核验运维对象、服务级别与运维性质"
+description: "查询各级行业主管部门与监管机构监管平台（业务监管与风险监测类信息系统）的运维采购、中标及采购意向公告，覆盖整体运维外包与驻场、巡检与故障响应、版本升级与补丁、接口与监管数据报送维护、数据质量核查、日志与安全运维、备份恢复、性能调优、运维期内功能优化与培训，含年度运维、多年期运维、原厂维保、信创替换后的适配运维与云化运行维护；运维对象、服务级别、响应时限、驻场人数、许可与授权范围、对接系统以公告及采购文件原文为准，不预设配置。默认全国近30个自然日第1页，分析默认近6个月有限样本。区分整体运维、模块与专项运维、运维伴随技术服务三类；平台新建与功能开发、通用IT运维外包、等保测评与密评、硬件与设备维保、云资源与链路租赁不自动纳入。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $supervision-platform-maintenance-tender-opportunity-radar 查找监管平台运维招投标商机，并依据公告核验运维对象与平台名称、服务范围与模块、服务级别与响应时限、驻场人数、运维期限、原厂授权与信创适配运维要求。"
+examples_zh:
+  - "查全国近30天监管平台运维服务采购公告，先看第1页。"
+  - "核验这份招标的运维对象与平台名称、服务范围与模块、服务级别与响应时限、驻场人数、运维期限、原厂授权与信创适配运维要求。"
+  - "分析近6个月监管平台运维招投标公告的地区分布，区分整体运维、模块与专项运维、运维伴随技术服务，说明样本范围与限制。"
+examples_en:
+  - "Find supervision platform maintenance procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the platform and maintenance scope, modules, service levels and response times, onsite staffing, term, OEM authorization and post-localization support."
+  - "Analyze the regional distribution of supervision platform maintenance tenders over the last six months, separating full, module-level and accompanying maintenance, and state the sample limits."
+interface:
+  display_name: "监管平台运维招投标商机雷达"
+  short_description: "发现监管平台运维招投标线索，核验运维对象、服务级别与运维性质"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $supervision-platform-maintenance-tender-opportunity-radar 查找并核验监管平台运维招投标商机。"
